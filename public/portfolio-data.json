@@ -1,0 +1,158 @@
+{
+  "personal": {
+    "name": "Ubaid Ullah Asim",
+    "email": "ubaidasim7417@gmail.com",
+    "phone": "+923154031364",
+    "title": "Senior Software Engineer (Agentic AI + Full Stack)",
+    "summary": "Senior Software Engineer with 6+ years of experience in Full Stack Development and Mobile App Development, and 3+ years of experience in Agentic AI and AI-powered systems. Skilled in building scalable applications using Flutter, React, Node.js, Python, Firebase, and AWS, with expertise in OpenAI APIs, LangChain, RAG, and autonomous AI agents. Focused on delivering high-performance, clean architecture, and production-ready AI-driven solutions."
+  },
+  "skills": {
+    "mobile": ["Flutter (Android & iOS)", "Cross-platform App Development"],
+    "frontend": ["React", "Next.js", "HTML", "CSS", "JavaScript"],
+    "backend": ["Node.js", "Express.js", "Python (Django / FastAPI)"],
+    "ai": ["OpenAI APIs", "LangChain", "RAG Systems", "Autonomous AI Agents", "LLM Integration"],
+    "databases": ["Firebase", "Firestore", "MongoDB", "PostgreSQL"],
+    "devops": ["AWS", "Firebase Cloud Functions", "CI/CD", "Docker"],
+    "apis": ["REST APIs", "GraphQL", "Third-party API Integrations"],
+    "architecture": ["Scalable System Design", "Clean Architecture", "Microservices Basics"],
+    "versionControl": ["Git", "GitHub", "GitLab", "Bitbucket"],
+    "tools": ["Agile/Scrum", "CI/CD Pipelines"]
+  },
+"experience": [
+
+    {
+      "title": "Senior Software Engineer",
+      "company": "Devsinn Technologies",
+      "period": "April 2020 - Present",
+      "responsibilities": [
+        "Developed and delivered scalable full-stack and mobile applications using Flutter, React, Node.js, and Python.",
+        "Built high-performance cross-platform mobile apps with clean architecture and optimized UI/UX.",
+        "Designed and implemented backend systems, REST APIs, and real-time features using Firebase, Express, and cloud services.",
+        "Worked on AI-powered systems including Agentic AI workflows, RAG pipelines, and LLM integrations using OpenAI APIs and LangChain.",
+        "Improved application performance, scalability, and reliability across production systems."
+      ]
+    }
+  ],
+"education": [
+
+    {
+      "degree": "Bachelors in Information Technology",
+      "institution": "Virtual University of Pakistan",
+      "period": "2023 - 2025"
+    }
+  ],
+  "projects": {
+    "fullStack": [
+      {
+        "name": "ChatSupplies",
+        "url": "https://www.chatsupplies.com/",
+        "tags": ["LLM", "React", "Next.js", "Node.js"],
+        "category": "Full Stack Development",
+        "description": "An AI-powered chatbot SaaS platform that enables businesses to create, train, and deploy intelligent chatbots. Offers customizable responses, real-time chat history, analytics, multilingual support, and easy website integration to improve customer engagement and automate support."
+      },
+      {
+        "name": "WyzePay",
+        "tags": ["Blockchain", "Java", "Frontend", "Backend", "Deployment", "Full Stack Development"],
+        "description": "A smart digital wallet platform designed to empower consumers and retailers. Enables users to maximize spending power while providing retailers access to affordable advance payments. Features secure transactions, loyalty-driven payments, and efficient financial management."
+      },
+      {
+        "name": "CHMRx",
+        "tags": ["Docker", "Node.js", "Scraping", "CI/CD", "React.js", "Nest.js", "Full Stack"],
+        "description": "A healthcare savings platform helping members access affordable prescriptions, lab tests, and mental health services. Offers U.S. and international pharmacy pricing, mail-order and compounding services, telemedicine, counseling, and prescription assistance programs."
+      },
+      {
+        "name": "Jiffy",
+        "tags": ["Frontend", "Backend", "Full Stack Development", "Deployment"],
+        "description": "An on-demand logistics and delivery platform in the UAE offering same-day, next-day, and scheduled delivery services. Features real-time tracking and double authentication."
+      },
+      {
+        "name": "Access Technologies",
+        "tags": ["React.js", "Node.js", "Nest.js", "Docker", "Scraping", "CI/CD", "Full Stack"],
+        "description": "A leading elevator installation company in Pakistan with over 15 years of experience. Specializes in designing and installing safe, reliable, and efficient elevator systems."
+      },
+      {
+        "name": "Rx101 Saver's Card",
+        "tags": ["React.js", "Node.js", "Nest.js", "Docker", "Scraping", "CI/CD", "Full Stack"],
+        "description": "A healthcare savings platform offering affordable access to medications, lab tests, and wellness programs."
+      },
+      {
+        "name": "H&M",
+        "tags": ["Blockchain", "Java", "Frontend", "Backend", "Deployment", "Full Stack Development"],
+        "description": "A leading global fashion and lifestyle e-commerce platform offering clothing, accessories, homeware, and beauty products."
+      },
+      {
+        "name": "WeTeachs",
+        "tags": ["React.js", "Node.js", "Next.js", "Blockchain", "Full Stack Development"],
+        "description": "A global learning and community platform that connects learners with real experts through chat or video sessions."
+      },
+      {
+        "name": "Hp Appen",
+        "tags": ["Java", "Node.js", "React", "Django", "AWS", "MongoDB"],
+        "description": "A Swedish-based MCQ platform designed for efficient syllabus preparation and exam readiness."
+      }
+    ],
+    "mobile": [
+      {
+        "name": "Salamly",
+        "playStore": "https://play.google.com/store/apps/details?id=com.salamgram.salamgram",
+        "appStore": "https://apps.apple.com/pk/app/salamly-muslim-social-life/id1612064624",
+        "tags": ["Flutter", "Firebase", "Provider", "In-App Review", "In-App Purchase", "LLM", "Blockchain", "Clean Architecture"],
+        "description": "A halal social media platform designed for the global Muslim community, enabling users to connect, share posts, create short videos, and engage in meaningful discussions within a safe and privacy-focused environment."
+      },
+      {
+        "name": "CircleUp",
+        "tags": ["Flutter", "Firebase", "REST APIs", "Bloc"],
+        "description": "A jobs platform connecting students with employment opportunities. Features a mobile app for students and a web-based panel for employees and admins."
+      },
+      {
+        "name": "Roshi Career",
+        "tags": ["Flutter", "Firebase", "Provider", "REST APIs", "Social Auth"],
+        "description": "A specialized career app akin to LinkedIn, tailored for recruiters and job seekers, featuring a built-in CV generator."
+      },
+      {
+        "name": "InstaCalm Anxiety",
+        "playStore": "https://play.google.com/store/apps/details?id=com.instacalm.instacalm_anxiety_treatment1",
+        "appStore": "https://apps.apple.com/pk/app/instacalm-anxiety-treatment/id1566417763",
+        "tags": ["Flutter", "Firebase", "PDFs", "In-App Purchase", "Music Player", "Flow Setup + Payments"],
+        "description": "An anxiety treatment app developed by a top U.S. anxiety therapist, employing 30+ Cognitive Behavioural Hypnotherapy Sessions for instant anxiety relief."
+      },
+      {
+        "name": "Umazing",
+        "tags": ["Flutter", "Firebase", "REST APIs", "Provider", "MVVM"],
+        "description": "A feature-rich eCommerce app providing seamless online shopping with product browsing, secure payments, and smooth order management."
+      },
+      {
+        "name": "WeTeachs App",
+        "playStore": "https://play.google.com/store/apps/details?id=com.weteachappneww.app",
+        "tags": ["Flutter", "FlutterFlow", "Firebase"],
+        "description": "Sign up and earn by sharing your knowledge—any skill you've learned could help someone in need."
+      },
+      {
+        "name": "ohReady Admin",
+        "playStore": "https://play.google.com/store/apps/details?id=com.digicare.ohreadyrestadmincenter",
+        "tags": ["Flutter", "Firebase", "REST APIs", "Provider", "Google Maps"],
+        "description": "A food delivery app allowing users to order food from their mobile phone."
+      },
+      {
+        "name": "Fittech",
+        "tags": ["React Native", "Flutter", "Firebase", "REST APIs", "Provider", "MVVM"],
+        "description": "A fitness app designed for gyms and Spanish speakers, facilitating daily fitness tracking."
+      },
+      {
+        "name": "IQRA Quran App",
+        "tags": ["React Native", "Local JSON", "Preferences", "Flutter", "Provider"],
+        "description": "A Quran app offering Quranic content, prayer times, tasbeeh, and information on names of Allah and Prophet Muhammad. Designed for offline use."
+      },
+      {
+        "name": "AirHomeRestaurant",
+        "tags": ["Flutter", "Firebase", "Provider", "Stripe", "REST APIs", "Maps"],
+        "description": "A specialized restaurant application featuring a dual interface for sellers and buyers, similar to FoodPanda."
+      },
+      {
+        "name": "PricePro",
+        "tags": ["React Native", "Custom Widget", "FlutterFlow", "Firebase"],
+        "description": "Application to manage menus of different restaurant branches. Copy/Move items across branches and set different rates."
+      }
+    ]
+  }
+}
